@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Doruk TV</title>
+<meta name="claude:search" content="Doruk TV adlı çocuk televizyon kanalının sayfası. İki program videosu izlenir, fotoğraflar büyütülerek gezilir. Mavi stüdyo görünümü, kırmızı düğmeler; kişisel video kanalı, galeri sitesi.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@0,400;0,600;1,800&display=swap">
+<style>
+:root{color-scheme:dark;--blue:#0a46b8;--deep:#06122e;--red:#d3121f;--ink:#fff;--soft:#d5e2ff}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth}
+body{margin:0;background:var(--deep);color:var(--ink);font:17px/1.55 "Exo 2",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.logo{font-style:italic;font-weight:800;line-height:1.05;margin:0}
+h2{font-size:clamp(32px,5vw,48px)}h3{font-size:clamp(24px,3.4vw,34px)}p{margin:0;max-width:60ch}
+a{color:inherit}img,video{display:block;max-width:100%}
+.in{max-width:1240px;margin:auto;padding-inline:max(16px,4vw)}
+:focus-visible{outline:3px solid #fff;outline-offset:3px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+header .in{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:64px}
+.logo{font-size:25px;text-decoration:none;white-space:nowrap}.logo b{background:var(--red);padding:1px 9px 3px;margin-left:3px;border-radius:3px}
+nav{display:flex}nav a{padding:10px;text-decoration:none;font-weight:600}nav a:hover{text-decoration:underline}
+.hero{position:relative;background:var(--blue)}
+.hero>img{width:100%;height:clamp(250px,58vw,620px);object-fit:cover;object-position:50% 60%}
+.hero .in{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px 32px;padding-block:26px 30px}
+.hero h1{font-size:clamp(38px,6vw,52px)}.hero p{color:var(--soft);margin-top:6px}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 24px;border:0;border-radius:5px;background:var(--red);color:#fff;font:600 18px "Exo 2",system-ui,sans-serif;cursor:pointer}
+.btn:hover{background:#b30d18}.btn::before{content:"";border:solid transparent;border-width:8px 0 8px 13px;border-left-color:#fff}
+</style>
+<header><div class="in"><a class="logo" href="#top">Doruk<b>TV</b></a><nav><a href="#videolar">Videolar</a><a href="#fotograflar">Fotoğraflar</a></nav></div></header>
+<main id="top">
+<section class="hero"><img src="studyo.jpg" alt="Doruk TV haber stüdyosu: sunucu, üzerinde Doruk TV yazan masanın arkasında">
+<div class="in"><div><h1>Doruk TV</h1><p>Nasıl yapılır, nasıl yapılmaz? Hepsi bu stüdyoda.</p></div><button class="btn" id="izle">Yayını izle</button></div></section>
+<style>
+#videolar{padding-block:clamp(44px,6vw,80px)}
+.v{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(0,1fr);gap:18px 36px;align-items:center;margin-top:32px}
+.v+.v{margin-top:clamp(40px,5vw,64px)}
+.v video{width:100%;aspect-ratio:16/9;background:#000;border-radius:6px}
+.v p{color:var(--soft);margin-top:10px}
+@media(min-width:801px){.v:nth-of-type(2){grid-template-columns:minmax(0,1fr) minmax(0,1.9fr)}.v:nth-of-type(2) video{order:2}}
+@media(max-width:800px){.v{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="videolar"><div class="in"><h2>Videolar</h2>
+<article class="v"><video id="v1" controls playsinline preload="metadata" poster="gulmek-kapak.jpg" src="gulmek.mp4" aria-label="Nasıl Gülünür, Nasıl Gülünmez"></video>
+<div><h3>Nasıl Gülünür, Nasıl Gülünmez?</h3><p>Nasıl Yapılır programında bu bölümün konusu gülmek.</p><p>5 dakika 42 saniye</p></div></article>
+<article class="v"><video id="v2" controls playsinline preload="metadata" poster="isik-kapak.jpg" src="isik.mp4" aria-label="Işık Nasıl Açılır"></video>
+<div><h3>Işık Nasıl Açılır?</h3><p>Işık düğmesi son dakika haberi oldu. Detaylar yayında.</p><p>1 dakika 50 saniye</p></div></article>
+</div></section>
+<style>
+#fotograflar{background:var(--blue);padding-block:clamp(44px,6vw,80px)}
+.g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:repeat(3,auto);gap:14px;margin-top:28px}
+.g button{padding:0;border:0;background:var(--deep);border-radius:6px;overflow:hidden;cursor:zoom-in;aspect-ratio:16/9}
+.g button:first-child{grid-row:span 3;aspect-ratio:auto;position:relative}.g button:nth-child(2){grid-column:span 2}
+.g img{width:100%;height:100%;object-fit:cover}.g button:first-child img{position:absolute;inset:0;object-position:50% 88%}
+.g button:nth-child(2){grid-row:span 2}
+@media(max-width:640px){.g{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:none}.g button:first-child{grid-column:span 2;grid-row:auto;aspect-ratio:4/5}.g button:nth-child(2){grid-row:auto}}
+dialog{border:0;padding:0;width:100vw;height:100dvh;max-width:none;max-height:none;background:#030917f5;color:#fff}
+dialog[open]{display:grid;grid-template-rows:minmax(0,1fr) auto}
+dialog img{width:100%;height:100%;object-fit:contain}
+dialog div{display:flex;justify-content:center;gap:10px;padding:12px}
+dialog button{min-height:48px;padding:0 18px;border:0;border-radius:5px;background:#fff;color:#06122e;font:600 16px "Exo 2",system-ui,sans-serif;cursor:pointer}
+footer .in{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center;padding-block:28px}
+</style>
+<section id="fotograflar"><div class="in"><h2>Fotoğraflar</h2><div class="g">
+<button aria-label="Fotoğrafı büyüt"><img src="foto.jpg" alt="Kulübenin camından gülümseyen çocuk"></button>
+<button aria-label="Fotoğrafı büyüt"><img src="kare-1.jpg" alt="Doruk TV stüdyosu"></button>
+<button aria-label="Fotoğrafı büyüt"><img src="kare-2.jpg" alt="Nasıl Yapılır programından bir an"></button>
+<button aria-label="Fotoğrafı büyüt"><img src="kare-3.jpg" alt="Haber bülteninin veda anı"></button>
+</div></div></section>
+</main>
+<footer><div class="in"><a class="logo" href="#top">Doruk<b>TV</b></a><span>Görüşürüz, hoşça kalın!</span></div></footer>
+<dialog id="buyuk" aria-label="Büyük fotoğraf"><img alt=""><div><button id="geri">Önceki</button><button id="ileri">Sonraki</button><button id="kapat">Kapat</button></div></dialog>
+<script>{
+const $=i=>document.getElementById(i),d=$('buyuk'),b=d.querySelector('img'),g=[...document.querySelectorAll('.g img')];let n=0;
+const show=i=>{n=(i+g.length)%g.length;b.src=g[n].src;b.alt=g[n].alt;if(!d.open)d.showModal()};
+g.forEach((m,i)=>m.parentNode.onclick=()=>show(i));
+$('geri').onclick=()=>show(n-1);$('ileri').onclick=()=>show(n+1);$('kapat').onclick=()=>d.close();
+b.onclick=()=>d.close();
+d.onkeydown=e=>{if(e.key==='ArrowLeft')show(n-1);if(e.key==='ArrowRight')show(n+1)};
+const v=[$('v1'),$('v2')];v.forEach(x=>x.onplay=()=>v.forEach(y=>y!==x&&y.pause()));
+$('izle').onclick=()=>{v[0].scrollIntoView({block:'center'});v[0].play().catch(()=>{})};
+}</script></body></html>
